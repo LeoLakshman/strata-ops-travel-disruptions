@@ -7,7 +7,7 @@ sdk: docker
 app_port: 7860
 pinned: false
 license: mit
----
+--- 
 
 # Strata Ops // U.S. Corporate Travel Disruption Intelligence
 
