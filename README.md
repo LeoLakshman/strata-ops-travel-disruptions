@@ -134,3 +134,9 @@ Potential next steps include inbound aircraft tracking, corporate booking/GDS in
 [![Open the live Strata Ops dashboard](https://img.shields.io/badge/✈️_LAUNCH_STRATA_OPS-Live_App-4f46e5?style=for-the-badge)](https://strata-ops-travel-disruptions.onrender.com/)
 
 </div>
+
+---
+
+<!-- repo-gardener:start -->
+<sub>Automated hygiene check by **repo-gardener** · Last verified: 2026-12-23 06:23 UTC · Markdown docs audited: 1 · Checks passed: 5/5</sub>
+<!-- repo-gardener:end -->
